@@ -35,8 +35,8 @@ Electrical & Electronics Engineering student at **NJIT** (Albert Dorman Honors C
 
 ## 📫 Reach me
 
-- LinkedIn: [your-linkedin](https://www.linkedin.com/in/YOUR-HANDLE)
-- Email: your.email@njit.edu
+- LinkedIn: [Chisom Ezeanya](https://www.linkedin.com/in/ezeanya-chisom-040689380/)
+- Email: cce25@njit.edu
 
 <!-- Optional stats card. Replace YOUR-USERNAME.
 ![Chisom's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true)
