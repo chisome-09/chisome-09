@@ -6,7 +6,7 @@ Electrical & Electronics Engineering student at **NJIT** (Albert Dorman Honors C
 
 - **Solid-State Flight Data Recorder ("Black Box")**: bare-metal C (no HAL) on an STM32F411RE. MPU-6500 IMU and W25Q128 NOR flash share one SPI bus, with DMA burst reads, timeout and overrun fault recovery, and a STOP-mode low-power state machine driven by Wake-on-Motion. Logs use a 256-byte page-aligned packet format with CRC-32 for power-loss recovery.
 - **NJIT Robotics Club (electrical team)**: designing an ESP32-based DAQ PCB, plus sensor selection and peripherals.
-- **Formula SAE NJIT (DAQ team)**: sensor selection and peripherals for the car's data acquisition system.
+- **Formula SAE NJIT (DAQ team)**: sensor selection and peripherals for the car's data acquisition system. I'm also working on an assigned side project to help improve the team's DAQ: FreeRTOS firmware that samples ADC sensor data and transmits CAN bus frames for trackside logging and diagnostics.
 - **Learning**: Verilog (HDLBits).
 
 ## 🧰 Tech
@@ -30,14 +30,14 @@ Electrical & Electronics Engineering student at **NJIT** (Albert Dorman Honors C
 
 | Project | Stack | Description |
 |---|---|---|
-| [Flight Data Recorder](https://github.com/YOUR-USERNAME/REPO-NAME) | STM32F411, C, SPI, DMA | Crash-survivable IMU logger with power-loss-safe flash storage |
-| [74HC595 LED Cascade](https://github.com/YOUR-USERNAME/REPO-NAME) | STM32 Nucleo-F411RE, C | Bit-banged shift register driver, no HAL |
+| [Flight Data Recorder](https://github.com/chisome-09/REPO-NAME) | STM32F411, C, SPI, DMA | Crash-survivable IMU logger with power-loss-safe flash storage |
+| [74HC595 LED Cascade](https://github.com/chisome-09/REPO-NAME) | STM32 Nucleo-F411RE, C | Bit-banged shift register driver, no HAL |
 
 ## 📫 Reach me
 
 - LinkedIn: [Chisom Ezeanya](https://www.linkedin.com/in/ezeanya-chisom-040689380/)
 - Email: cce25@njit.edu
 
-<!-- Optional stats card. Replace YOUR-USERNAME.
-![Chisom's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true)
+<!-- Optional stats card. Replace chisome-09.
+![Chisom's GitHub stats](https://github-readme-stats.vercel.app/api?username=chisome-09&show_icons=true&hide_border=true)
 -->
